@@ -1,6 +1,6 @@
-# Changelog
+﻿# Changelog
 
-## 2026-11-28 � Phase 0 implementation (exit verification pending)
+## 2026-11-28 — Phase 0 implementation (exit verification pending)
 
 Added repository/module stubs, persistent agent rules, Postgres 16 Compose,
 Make recipes, uv workspace and lockfile, Ruff, strict mypy, pytest import smoke
@@ -10,3 +10,4 @@ Documented technology decisions and setup. Local specs remain ignored by Git.
 Validation: 2 tests pass; Ruff lint and format pass; mypy checks 43 source files.
 Docker Engine is stopped and GNU Make is missing, so clean-clone make up/test
 is not verified. Hosted CI is configured but has not run. Phase 1 is not started.
+
