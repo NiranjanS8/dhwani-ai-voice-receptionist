@@ -1,7 +1,7 @@
 ﻿# Working rules for Dhwani
 
 1. **Verify SDK APIs before coding.** LiveKit Agents, Twilio/Exotel, Deepgram, Sarvam and ElevenLabs APIs change often. Read the current official docs (or fetch them) before writing integration code. Never guess method names from memory.
-2. **One task = one small commit.** Conventional commit messages (`feat:`, `fix:`, `test:`, `docs:`, `chore:`).
+2. **One task = one small commit.** Conventional commit messages (`feat:`, `fix:`, `test:`, `docs:`, `chore:`). Keep messages to 1–2 lines maximum; never use a phase prefix.
 3. **Tests first for business logic.** Booking, availability and time handling must have unit tests before the voice layer touches them.
 4. **The LLM never touches the database directly.** It only calls the tools defined in section 4. All validation lives in the backend.
 5. **All times are stored in UTC, displayed and spoken in `Asia/Kolkata`.** Never do timezone math in the prompt.
