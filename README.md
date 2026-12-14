@@ -17,6 +17,9 @@ Windows without Make: run `docker compose up -d --wait`, `uv sync --locked`,
 Copy `.env.example` to `.env` before runtime implementation. No provider accounts,
 keys or phone number are needed yet. Compose credentials are for local development.
 
+If Windows blocks port 5432, set `POSTGRES_PORT=55432` in `.env` and use
+port 55432 in `DATABASE_URL` as well. The container still uses port 5432.
+
 Directories: backend (API), agent (voice), evals (simulation), dashboard (Phase 8),
 scripts and docs. PLAN.md and DESIGN.md are local owner-managed specs ignored by Git.
 

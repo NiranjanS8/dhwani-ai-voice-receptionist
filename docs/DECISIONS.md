@@ -27,3 +27,8 @@ Use Dhwani as the product name; preserve clinicvoice as the database name for co
 
 ## 004: Local infrastructure
 Compose uses development-only clinic credentials, loopback binding and persistent named storage. Provider accounts are unnecessary for Phase 0.
+
+## 005: Configurable local Postgres port (2026-12-14)
+Windows blocks binding port 5432 on this host. Keep the conventional default,
+but allow POSTGRES_PORT to override it. Port 55432 successfully starts a healthy
+Postgres container. DATABASE_URL must use the same host port.
