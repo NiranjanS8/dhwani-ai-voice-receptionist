@@ -16,7 +16,7 @@
 | Dashboard | React + Vite + TypeScript + Tailwind + Recharts | |
 | Observability | OpenTelemetry traces, structured JSON logs, Langfuse (or similar) for LLM traces | |
 | Infra | Docker Compose locally; deploy to Fly.io/Railway/Render + LiveKit Cloud | |
-| CI | GitHub Actions: lint, type-check, tests, eval smoke subset | |
+| Validation | Local lint, type-check and tests via `make check` | Owner opted out of GitHub Actions; see decision 006 |
 
 
 ## 002: Foundation scope
@@ -32,3 +32,13 @@ Compose uses development-only clinic credentials, loopback binding and persisten
 Windows blocks binding port 5432 on this host. Keep the conventional default,
 but allow POSTGRES_PORT to override it. Port 55432 successfully starts a healthy
 Postgres container. DATABASE_URL must use the same host port.
+
+## 006: Local validation instead of GitHub Actions (2026-12-14)
+The owner requested removal of GitHub Actions. Remove the workflow and retain
+the Make targets and pre-commit hooks. Run checks locally before commits or
+pushes; future eval smoke checks also run locally when implemented. This
+supersedes the plan's hosted-CI requirements. Previous successful CI runs remain
+historical evidence, not an ongoing requirement.
+
+AGENTS.md is also local-only at the owner's request, alongside PLAN.md and
+DESIGN.md. It remains on disk but is removed from Git tracking; history is retained.
